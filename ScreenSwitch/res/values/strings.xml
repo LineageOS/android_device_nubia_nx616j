@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">Screen switch</string>
+
+    <string name="tile_label">Back screen</string>
+    <string name="tile_front">Front screen in use</string>
+    <string name="tile_back">In use</string>
+
+    <string name="blocked_call">Can\'t switch screens during a call</string>
+    <string name="blocked_keyguard">Unlock the phone to switch screens</string>
+    <string name="blocked_camera">Can\'t switch screens while the camera is in use</string>
+    <string name="blocked_game">Can\'t switch screens while playing a game</string>
+
+    <string name="camera_back_title">Take selfies with the main camera?</string>
+    <string name="camera_back_text">The front camera is the main camera, it faces the back screen.</string>
+    <string name="camera_back_ok">Switch</string>
+    <string name="camera_front_title">Return to the front screen?</string>
+    <string name="camera_front_text">The camera app switched to a rear camera.</string>
+    <string name="camera_front_ok">Return</string>
+    <string name="camera_front_stay">Stay</string>
+</resources>
