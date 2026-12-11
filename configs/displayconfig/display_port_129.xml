@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The LineageOS Project
+
+     SPDX-License-Identifier: Apache-2.0
+-->
+<!--
+     The front and the back screen are two modes of the same display. Scale the
+     density with the resolution so the back screen shows the same layout as the
+     front one, like stock, which kept 1080x2280 and scaled it down.
+-->
+<displayConfiguration>
+    <name>Built-In Display</name>
+    <densityMapping>
+        <density>
+            <height>2280</height>
+            <width>1080</width>
+            <density>440</density>
+        </density>
+        <density>
+            <height>1520</height>
+            <width>720</width>
+            <density>293</density>
+        </density>
+    </densityMapping>
+</displayConfiguration>
