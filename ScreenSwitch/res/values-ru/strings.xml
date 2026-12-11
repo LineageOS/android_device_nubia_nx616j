@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The LineageOS Project
+
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">Смена экрана</string>
+
+    <string name="tile_label">Задний экран</string>
+    <string name="tile_front">Используется передний</string>
+    <string name="tile_back">Используется</string>
+
+    <string name="blocked_call">Во время звонка экран не переключается</string>
+    <string name="blocked_keyguard">Разблокируйте телефон, чтобы сменить экран</string>
+    <string name="blocked_camera">Пока камера открыта, экран не переключается</string>
+    <string name="blocked_game">Во время игры экран не переключается</string>
+
+    <string name="camera_back_title">Селфи на основную камеру?</string>
+    <string name="camera_back_text">Фронтальная камера — это основная камера, она смотрит в сторону заднего экрана.</string>
+    <string name="camera_back_ok">Перейти</string>
+    <string name="camera_front_title">Вернуться на передний экран?</string>
+    <string name="camera_front_text">Приложение камеры переключилось на заднюю камеру.</string>
+    <string name="camera_front_ok">Вернуться</string>
+    <string name="camera_front_stay">Остаться</string>
+</resources>
