@@ -27,7 +27,7 @@ namespace_imports = [
 ]
 
 blob_fixups: blob_fixups_user_type = {
-    'vendor/lib/hw/audio.primary.sdm845.so') : blob_fixup()
+    'vendor/lib/hw/audio.primary.sdm845.so': blob_fixup()
         .add_needed('libprocessgroup.so'),
     'vendor/lib64/libgoodixhwfingerprint.so': blob_fixup()
         .remove_needed('libkeymaster_messages.so')
